@@ -29,21 +29,9 @@
   <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases" />
   <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm&theme=dark" alt="Tools" />
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=pycharm" width="60" alt="PyCharm" />
 </p>
 
----
-
-## 📌 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| 🔗 **Project Name** | Short description of what it does | `React` `Laravel` `SQLite` |
-| 🔗 **Project Name** | Short description of what it does | `PHP` `MySQL` `Bootstrap` |
-| 🔗 **Project Name** | Short description of what it does | `HTML` `Tailwind` `JS` |
-
-> ✏️ Replace the rows above with your real projects and add links to them.
-
----
 
 ## 📊 GitHub Stats
 

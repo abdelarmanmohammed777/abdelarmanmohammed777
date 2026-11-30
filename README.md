@@ -27,6 +27,7 @@
   <img src="https://skillicons.dev/icons?i=php,laravel,python&theme=dark" alt="Backend" />
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
   <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm&theme=dark" alt="Tools" />
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
 </p>
 

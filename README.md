@@ -21,24 +21,12 @@
 
 ## ⚡ Tech Stack
 
-### 🎨 Frontend
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap&theme=dark" alt="Frontend" />
-</p>
-
-### ⚙️ Backend
-<p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,python&theme=dark" alt="Backend" />
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
-</p>
-
-### 🗄️ Databases
-<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases" />
-</p>
-
-### 🛠️ Tools
-<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" />
 </p>
 
